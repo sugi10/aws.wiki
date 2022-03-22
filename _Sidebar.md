@@ -1,5 +1,6 @@
 1. [StackSets前提](https://github.com/sugi10/aws/wiki/StackSets%E5%89%8D%E6%8F%90)
 <br>全リージョンでCloudformationを実行するため。
 2. CISベンチーマーク対応<br>
-  >a<br>
-  >b
+  * <br>
+  * aa
+
