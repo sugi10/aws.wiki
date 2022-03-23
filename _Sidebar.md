@@ -6,5 +6,5 @@
     ア.単一リージョンでAWS Configを有効にする。<br>
        [（ア）S3バケット作成](https://github.com/sugi10/aws/wiki/AWSConfig_IAM作成)<br>
        [（イ）IAM作成](https://github.com/sugi10/aws/wiki/AWSConfig_S3バケット作成)<br>
-       [（ウ）AWSConfig有効化＋稼働確認](https://github.com/sugi10/aws/wiki/AWSConfig_有効化)<br>
-    イ.全リージョンでAWS Configを有効にする。
+       [（ウ）AWSConfig有効化＋稼働確認](https://github.com/sugi10/aws/wiki/AWSConfig_単一リージョン有効化)<br>
+    [イ.全リージョンでAWS Configを有効にする。](https://github.com/sugi10/aws/wiki/AWSConfig_全リージョン有効化)
