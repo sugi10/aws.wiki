@@ -1,4 +1,6 @@
 
+* IAMロールとS3バケットはAWSConfigで一つを利用するため、<br>
+まずは単一リージョンでAWSConfig有効化＋設定を行う。
 * 事前にS3に保存するためのIAMポリシーを作成する。<br>
 https://docs.aws.amazon.com/ja_jp/config/latest/developerguide/iamrole-permissions.html#iam-role-policies-S3-bucket
 
