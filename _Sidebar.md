@@ -1,4 +1,4 @@
-1. [StackSets設定](https://github.com/sugi10/aws/wiki/Intro_StackSets前提)<br>
+1. [StackSets設定](https://github.com/sugi10/aws/wiki/Intro_StackSets設定)<br>
 全リージョンでCloudformationを実行するためのIAM Role作成。
 2. CISベンチーマーク対応<br>
   [(1) 1.21 AWS IAM Access Analyzer が有効になっていることを確認します。](https://github.com/sugi10/aws/wiki/AccessAnalyzer_EventBrigeSNS%E4%BD%9C%E6%88%90)<br>
