@@ -1,5 +1,5 @@
 
-* AWS ConfigのデータをS3に保存するためのIAMポリシーを作成する。
+* 事前にS3に保存するためのIAMポリシーを作成する。<br>
 https://docs.aws.amazon.com/ja_jp/config/latest/developerguide/iamrole-permissions.html#iam-role-policies-S3-bucket
 
 
@@ -33,7 +33,7 @@ https://docs.aws.amazon.com/ja_jp/config/latest/developerguide/iamrole-permissio
 }
 ```
 
-
+*　S3アクセスするためのIAMロールを作成し、事前に作成したS3ポリシーをアタッチする。
 
 
 
